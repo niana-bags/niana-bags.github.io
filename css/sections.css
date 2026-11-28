@@ -361,14 +361,25 @@
   border-bottom: 1px dashed rgb(50 50 50 / 0.35);
 }
 
-.footer__title {
-  font-family: var(--font-head);
-  font-size: clamp(1.75rem, 3vw, 2.5rem);
-  line-height: 1.1;
+/* NA script logo, as in the Canva footer */
+.footer__logo {
+  display: inline-block;
+  border-radius: 6px;
+}
+
+.footer__logo img {
+  width: 7.5rem;
+  height: auto;
+  transition: transform var(--dur) var(--ease);
+}
+
+.footer__logo:hover img {
+  transform: rotate(-3deg) scale(1.03);
 }
 
 .footer__tagline {
-  margin-top: 0.4rem;
+  margin-top: 0.6rem;
+  max-width: 16rem;
   font-weight: 300;
 }
 

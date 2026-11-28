@@ -27,7 +27,7 @@ window.NIANA_I18N_SK = Object.freeze({
     'leather': 'kožené',
 
     // ---------- Footer ----------
-    'Made by hand, piece by piece.': 'Ručne vyrobené, kúsok po kúsku.',
+    'Handmade bags – Made by hand, piece by piece.': 'Ručne vyrábané tašky – kúsok po kúsku.',
     'Crochet': 'Háčkované',
     'Leather': 'Kožené',
     'About': 'O NIANA',
