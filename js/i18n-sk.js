@@ -30,6 +30,8 @@ window.NIANA_I18N_SK = Object.freeze({
     'Handmade bags – Made by hand, piece by piece.': 'Ručne vyrábané tašky – kúsok po kúsku.',
     'Crochet': 'Háčkované',
     'Leather': 'Kožené',
+    'Keychains': 'Kľúčenky',
+    'Laptop sleeves': 'Obaly na notebook',
     'About': 'O NIANA',
     'Contact': 'Kontakt',
     'Care notes live on every page': 'Rady na starostlivosť nájdeš pri každej taške',
@@ -219,7 +221,7 @@ window.NIANA_I18N_SK = Object.freeze({
   attr: {
     'NIANA, home': 'NIANA, domov',
     'Footer': 'Päta stránky',
-    'Filter bags by type': 'Filtrovať tašky podľa typu',
+    'Filter by type': 'Filtrovať podľa typu',
     'Bags': 'Tašky',
     'All photos': 'Všetky fotky',
     'A few NIANA bags': 'Niekoľko tašiek NIANA',
@@ -252,6 +254,8 @@ window.NIANA_I18N_SK = Object.freeze({
 
   // Texts that scripts write into the page
   js: {
+    // shop
+    'Coming soon': 'Už čoskoro',
     // contact form
     'Sending…': 'Odosielam…',
     "Thank you! Your message is on its way. I'll get back to you soon.": 'Ďakujem! Tvoja správa je na ceste. Čoskoro sa ti ozvem.',

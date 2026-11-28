@@ -1,6 +1,7 @@
-// Shop filters: All / Crochet / Leather.
-// Without JS every bag stays visible. With JS, the filter is read from and
-// written to the URL hash (shop.html#crochet, shop.html#leather).
+// Shop filters: All / Crochet / Leather / Keychains / Laptop sleeves.
+// Without JS every piece stays visible. With JS, the filter is read from and
+// written to the URL hash (shop.html#crochet, shop.html#laptop-sleeves).
+// A card joins a category through its data-type, e.g. <li data-type="keychains">.
 (() => {
   const filters = document.querySelector('[data-shop-filters]');
   const grid = document.querySelector('[data-shop-grid]');
@@ -38,6 +39,9 @@
     grid.classList.add('is-filtering');
   };
 
+  const t = window.NIANA_T || ((s) => s);
+  const catalog = grid.closest('.shop-catalog');
+
   const apply = (filter, { animate }) => {
     let visible = 0;
     cards.forEach((card) => {
@@ -50,7 +54,9 @@
       button.setAttribute('aria-pressed', String(button.dataset.filter === filter));
     });
 
-    const label = countLabel(visible);
+    // Categories with no pieces yet (keychains, laptop sleeves) say "coming soon".
+    if (catalog) catalog.classList.toggle('is-empty', visible === 0);
+    const label = visible === 0 ? t('Coming soon') : countLabel(visible);
     if (count.textContent !== label) count.textContent = label;
     if (animate) replayFade();
   };

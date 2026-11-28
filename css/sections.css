@@ -281,9 +281,9 @@
   z-index: 1;
   padding: 0.15rem 0.65rem;
   border-radius: var(--radius-pill);
-  background: var(--ink);
-  color: var(--paper);
-  box-shadow: 0 4px 12px rgb(50 50 50 / 0.2);
+  background: var(--pink);
+  color: var(--ink);
+  box-shadow: 0 4px 12px rgb(50 50 50 / 0.15);
   font-size: 0.6875rem;
   font-weight: 500;
   letter-spacing: 0.1em;

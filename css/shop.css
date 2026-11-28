@@ -178,6 +178,12 @@
   line-height: 1.1;
 }
 
+/* Empty category: the "more coming soon..." line becomes the whole content */
+.shop-catalog.is-empty .shop-catalog__more {
+  margin-top: 0;
+  min-height: 40vh;
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 1100px) {
   .shop-grid {
