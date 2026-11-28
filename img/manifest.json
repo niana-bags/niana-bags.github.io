@@ -1,0 +1,323 @@
+{
+  "hero-wide": {
+    "name": "hero-wide",
+    "fallback": "jpg",
+    "widths": [
+      640,
+      1024,
+      1600,
+      2200
+    ],
+    "aspect": {
+      "width": 2200,
+      "height": 1227
+    }
+  },
+  "hero-tall": {
+    "name": "hero-tall",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1151
+    ],
+    "aspect": {
+      "width": 1151,
+      "height": 2048
+    }
+  },
+  "why-burgundy-crochet": {
+    "name": "why-burgundy-crochet",
+    "fallback": "jpg",
+    "widths": [
+      640,
+      1024,
+      1600,
+      2000
+    ],
+    "aspect": {
+      "width": 2956,
+      "height": 1860
+    }
+  },
+  "brown-crochet": {
+    "name": "brown-crochet",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1200
+    ],
+    "aspect": {
+      "width": 3480,
+      "height": 6192
+    }
+  },
+  "purple-crochet": {
+    "name": "purple-crochet",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1200
+    ],
+    "aspect": {
+      "width": 1537,
+      "height": 2734
+    }
+  },
+  "green-crochet": {
+    "name": "green-crochet",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1200
+    ],
+    "aspect": {
+      "width": 1536,
+      "height": 2734
+    }
+  },
+  "explore-crochet": {
+    "name": "explore-crochet",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1200
+    ],
+    "aspect": {
+      "width": 2956,
+      "height": 5253
+    }
+  },
+  "explore-leather": {
+    "name": "explore-leather",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1151
+    ],
+    "aspect": {
+      "width": 1151,
+      "height": 2048
+    }
+  },
+  "logo-na": {
+    "name": "logo-na",
+    "fallback": "png",
+    "widths": [
+      96,
+      188
+    ],
+    "aspect": {
+      "width": 188,
+      "height": 110
+    }
+  },
+  "shop-burgundy-crochet": {
+    "name": "shop-burgundy-crochet",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1200
+    ],
+    "aspect": {
+      "width": 3480,
+      "height": 5571
+    }
+  },
+  "shop-baby-pink-crochet": {
+    "name": "shop-baby-pink-crochet",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1200
+    ],
+    "aspect": {
+      "width": 3480,
+      "height": 6192
+    }
+  },
+  "shop-pine-green-crochet": {
+    "name": "shop-pine-green-crochet",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1151
+    ],
+    "aspect": {
+      "width": 1151,
+      "height": 2048
+    }
+  },
+  "shop-baby-pink-leather": {
+    "name": "shop-baby-pink-leather",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1151
+    ],
+    "aspect": {
+      "width": 1151,
+      "height": 2048
+    }
+  },
+  "shop-cuba-custom-crochet": {
+    "name": "shop-cuba-custom-crochet",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1200
+    ],
+    "aspect": {
+      "width": 2268,
+      "height": 4032
+    }
+  },
+  "shop-wine-red-crochet": {
+    "name": "shop-wine-red-crochet",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1200
+    ],
+    "aspect": {
+      "width": 1375,
+      "height": 1834
+    }
+  },
+  "shop-triangle-black-crochet": {
+    "name": "shop-triangle-black-crochet",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1151
+    ],
+    "aspect": {
+      "width": 1151,
+      "height": 2048
+    }
+  },
+  "shop-fluffy-blue-crochet": {
+    "name": "shop-fluffy-blue-crochet",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1200
+    ],
+    "aspect": {
+      "width": 1429,
+      "height": 1905
+    }
+  },
+  "shop-white-crochet": {
+    "name": "shop-white-crochet",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1200
+    ],
+    "aspect": {
+      "width": 1537,
+      "height": 2734
+    }
+  },
+  "shop-matcha-green-crochet": {
+    "name": "shop-matcha-green-crochet",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1200
+    ],
+    "aspect": {
+      "width": 3480,
+      "height": 4350
+    }
+  },
+  "shop-dark-blue-crochet": {
+    "name": "shop-dark-blue-crochet",
+    "fallback": "jpg",
+    "widths": [
+      400,
+      800,
+      1200
+    ],
+    "aspect": {
+      "width": 2195,
+      "height": 2926
+    }
+  },
+  "about-cutout-black-triangle": {
+    "name": "about-cutout-black-triangle",
+    "fallback": "png",
+    "widths": [
+      300,
+      377
+    ],
+    "aspect": {
+      "width": 377,
+      "height": 600
+    }
+  },
+  "about-cutout-pink-leather": {
+    "name": "about-cutout-pink-leather",
+    "fallback": "png",
+    "widths": [
+      300,
+      385
+    ],
+    "aspect": {
+      "width": 385,
+      "height": 606
+    }
+  },
+  "about-cutout-pink-crochet": {
+    "name": "about-cutout-pink-crochet",
+    "fallback": "png",
+    "widths": [
+      278
+    ],
+    "aspect": {
+      "width": 278,
+      "height": 601
+    }
+  },
+  "about-nina": {
+    "name": "about-nina",
+    "fallback": "png",
+    "widths": [
+      400,
+      800,
+      910
+    ],
+    "aspect": {
+      "width": 910,
+      "height": 1441
+    }
+  },
+  "about-reviews-phone": {
+    "name": "about-reviews-phone",
+    "fallback": "png",
+    "widths": [
+      450,
+      900
+    ],
+    "aspect": {
+      "width": 900,
+      "height": 871
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "niana-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "NIANA handmade bags website",
+  "type": "module",
+  "scripts": {
+    "images": "node tools/optimize-images.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.5"
+  }
+}

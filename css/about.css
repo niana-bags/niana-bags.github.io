@@ -1,0 +1,269 @@
+/* About page: intro + bag collage, Meet Nina, Reviews (Canva page 3) */
+
+.about-eyebrow {
+  font-size: var(--fs-small);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+/* ---------- About Niana ---------- */
+.about-intro {
+  background: var(--paper);
+}
+
+.about-intro__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+}
+
+.about-intro__text {
+  display: grid;
+  gap: var(--space-md);
+  max-width: 34rem;
+}
+
+.about-intro h1 {
+  font-size: clamp(2.75rem, 5.5vw, 4.5rem);
+}
+
+.about-intro__text p:not(.about-eyebrow),
+.meet__text p {
+  font-weight: 300;
+}
+
+.about-intro__text em {
+  font-style: normal;
+  font-weight: 500;
+}
+
+/* Three cut-out bags, loosely scattered like on a table */
+.about-intro__bags {
+  position: relative;
+  height: min(68svh, 38rem);
+}
+
+.about-bag {
+  position: absolute;
+  transition: transform 600ms var(--ease);
+}
+
+.about-bag img {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 14px 22px rgb(50 50 50 / 0.18));
+}
+
+/* Triangle, as in Canva: two bags on top, one below in the middle, with air between */
+.about-bag--1 { width: 30%; left: 0; top: 0; transform: rotate(-12deg); }
+.about-bag--2 { width: 32%; right: 0; top: 6%; transform: rotate(12deg); }
+.about-bag--3 { width: 22%; left: 40%; bottom: 0; transform: rotate(-4deg); }
+
+.about-bag--1:hover { transform: rotate(-8deg) translateY(-8px); }
+.about-bag--2:hover { transform: rotate(8deg) translateY(-8px); }
+.about-bag--3:hover { transform: rotate(0deg) translateY(-8px); }
+
+/* ---------- Meet Nina ---------- */
+.meet {
+  background-color: var(--pink);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='48' viewBox='0 0 160 48'%3E%3Cpath d='M0 24 Q20 10 40 24 T80 24 T120 24 T160 24' fill='none' stroke='%23ffffff' stroke-opacity='.45' stroke-width='2' stroke-dasharray='7 6' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-size: 160px 48px;
+}
+
+.meet__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+}
+
+.meet__photo {
+  margin: 0;
+  justify-self: center;
+  width: min(100%, 26rem);
+}
+
+/* White outline around the cut-out, like the sticker look in Canva */
+.meet__photo img {
+  width: 100%;
+  height: auto;
+  max-height: 72svh;
+  object-fit: contain;
+  filter:
+    drop-shadow(3px 0 0 var(--white)) drop-shadow(-3px 0 0 var(--white))
+    drop-shadow(0 3px 0 var(--white)) drop-shadow(0 -3px 0 var(--white))
+    drop-shadow(0 16px 24px rgb(50 50 50 / 0.15));
+}
+
+.meet__text {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-md);
+  max-width: 34rem;
+}
+
+/* ---------- Reviews ---------- */
+/* The hands rise from the bottom edge of the section, so it sits flush at the bottom */
+.reviews {
+  background: var(--paper);
+  justify-content: flex-end;
+  padding-bottom: 0;
+  overflow: hidden;
+}
+
+.reviews__grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  grid-template-rows: auto 1fr;
+  min-height: min(78svh, 46rem);
+}
+
+.reviews__title {
+  grid-column: 1;
+  align-self: start;
+}
+
+.reviews__phone {
+  grid-column: 1;
+  grid-row: 2;
+  align-self: end;
+  width: min(100%, 36rem);
+}
+
+.reviews__phone img {
+  width: 100%;
+  height: auto;
+  max-height: 72svh;
+  object-fit: contain;
+  object-position: bottom left;
+}
+
+/* Speech bubbles, scattered like a chat on the right */
+.reviews__list {
+  grid-column: 2;
+  grid-row: 1 / -1;
+  position: relative;
+  min-height: 34rem;
+}
+
+.bubble {
+  position: absolute;
+  width: clamp(10rem, 16vw, 14rem);
+  padding: 1rem 1.15rem 0.8rem;
+  border-radius: var(--radius-card);
+  background: var(--pink);
+  box-shadow: var(--shadow-card);
+  transition: transform var(--dur) var(--ease);
+}
+
+/* Tail at the bottom-left of each bubble */
+.bubble::after {
+  content: "";
+  position: absolute;
+  left: 1.25rem;
+  bottom: -0.9rem;
+  width: 1.4rem;
+  height: 1rem;
+  background: var(--pink);
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.bubble:hover {
+  transform: translateY(-4px) rotate(-1deg);
+}
+
+.bubble blockquote {
+  margin: 0;
+  font-size: var(--fs-small);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.bubble__by {
+  margin-top: 0.4rem;
+  text-align: right;
+  font-size: var(--fs-small);
+}
+
+.bubble--1 { left: 6%; top: 18%; }
+.bubble--2 { right: 4%; top: 0; }
+.bubble--3 { left: 34%; top: 38%; }
+.bubble--4 { right: 0; top: 54%; }
+.bubble--5 { left: 16%; bottom: 8%; width: clamp(12rem, 19vw, 16rem); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .about-intro__grid,
+  .meet__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-intro__bags {
+    height: 22rem;
+    max-width: 26rem;
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  .meet__photo {
+    width: min(70%, 18rem);
+  }
+
+  .meet__photo img {
+    max-height: 46svh;
+  }
+
+  .reviews__grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    min-height: 0;
+  }
+
+  .reviews__title {
+    margin-bottom: var(--space-md);
+  }
+
+  /* Stack the bubbles, alternating sides like a chat */
+  .reviews__list {
+    grid-column: 1;
+    grid-row: 2;
+    min-height: 0;
+    display: grid;
+    gap: 1.6rem;
+  }
+
+  .bubble,
+  .bubble--5 {
+    position: relative;
+    inset: auto;
+    width: min(78%, 17rem);
+  }
+
+  .bubble:nth-child(even) {
+    justify-self: end;
+  }
+
+  .bubble:nth-child(even)::after {
+    left: auto;
+    right: 1.25rem;
+    clip-path: polygon(0 0, 100% 0, 100% 100%);
+  }
+
+  .reviews__phone {
+    grid-row: 3;
+    justify-self: center;
+    width: min(100%, 24rem);
+    margin-top: var(--space-lg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-bag:hover,
+  .bubble:hover {
+    transform: none;
+  }
+}

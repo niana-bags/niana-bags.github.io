@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="js/lang.js"></script>
+  <title>About NIANA — handmade bags by Nina</title>
+  <meta name="description" content="Meet Nina, who crochets every NIANA bag by hand between Slovakia and Belgium. One bag at a time, never restocked.">
+  <meta name="theme-color" content="#ffbecc">
+  <link rel="icon" type="image/png" href="img/logo-na-96.png">
+
+  <link rel="preload" href="fonts/soli-px-bold.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/about.css">
+  <script src="js/i18n-sk.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/nav.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-header" data-header>
+    <nav class="nav container" aria-label="Main">
+      <a class="nav__logo" href="index.html" aria-label="NIANA, home">
+        <picture>
+          <source type="image/avif" srcset="img/logo-na-96.avif 96w, img/logo-na-188.avif 188w" sizes="80px">
+          <source type="image/webp" srcset="img/logo-na-96.webp 96w, img/logo-na-188.webp 188w" sizes="80px">
+          <img src="img/logo-na-188.png" srcset="img/logo-na-96.png 96w, img/logo-na-188.png 188w" sizes="80px"
+               width="188" height="110" alt="">
+        </picture>
+      </a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <div class="nav__menu" id="nav-menu" data-nav-menu>
+        <ul class="nav__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <p class="nav__lang" aria-label="Language">
+          <span aria-current="true">EN</span><span aria-hidden="true">/</span><span>SK</span>
+        </p>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="about">
+    <!-- ============ ABOUT NIANA ============ -->
+    <section class="about-intro screen" aria-labelledby="about-title">
+      <div class="about-intro__grid container">
+        <div class="about-intro__text">
+          <p class="about-eyebrow">About</p>
+          <h1 id="about-title">About Niana</h1>
+          <p>
+            Buying a Niana bag is closer to buying someone's time than buying a product.
+            Nina sits down with cotton yarn and crochets each bag by hand, no two quite identical,
+            since hands aren't machines and that's the whole point. The yarn is picked for how it
+            holds up over years, not how it looks on day one. <em>Nothing gets restocked, because
+            that would mean making the same thing twice.</em>
+          </p>
+        </div>
+
+        <ul class="about-intro__bags" aria-label="A few NIANA bags">
+          <li class="about-bag about-bag--1">
+            <picture>
+              <source type="image/avif" srcset="img/about-cutout-black-triangle-300.avif 300w, img/about-cutout-black-triangle-377.avif 377w" sizes="(min-width: 769px) 16vw, 32vw">
+              <source type="image/webp" srcset="img/about-cutout-black-triangle-300.webp 300w, img/about-cutout-black-triangle-377.webp 377w" sizes="(min-width: 769px) 16vw, 32vw">
+              <img src="img/about-cutout-black-triangle-377.png" width="377" height="600" decoding="async"
+                   alt="Black crochet triangle bag with pink braided straps">
+            </picture>
+          </li>
+          <li class="about-bag about-bag--2">
+            <picture>
+              <source type="image/avif" srcset="img/about-cutout-pink-leather-300.avif 300w, img/about-cutout-pink-leather-385.avif 385w" sizes="(min-width: 769px) 16vw, 32vw">
+              <source type="image/webp" srcset="img/about-cutout-pink-leather-300.webp 300w, img/about-cutout-pink-leather-385.webp 385w" sizes="(min-width: 769px) 16vw, 32vw">
+              <img src="img/about-cutout-pink-leather-385.png" width="385" height="606" decoding="async"
+                   alt="Baby pink leather bag with a peach crochet strap and a pompom charm">
+            </picture>
+          </li>
+          <li class="about-bag about-bag--3">
+            <picture>
+              <source type="image/avif" srcset="img/about-cutout-pink-crochet-278.avif 278w" sizes="(min-width: 769px) 12vw, 26vw">
+              <source type="image/webp" srcset="img/about-cutout-pink-crochet-278.webp 278w" sizes="(min-width: 769px) 12vw, 26vw">
+              <img src="img/about-cutout-pink-crochet-278.png" width="278" height="601" decoding="async"
+                   alt="Hot pink crochet bag with a pearl chain">
+            </picture>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ MEET NINA ============ -->
+    <section class="meet screen" aria-labelledby="meet-title">
+      <div class="meet__grid container">
+        <figure class="meet__photo">
+          <picture>
+            <source type="image/avif" srcset="img/about-nina-400.avif 400w, img/about-nina-800.avif 800w, img/about-nina-910.avif 910w" sizes="(min-width: 769px) 34vw, 70vw">
+            <source type="image/webp" srcset="img/about-nina-400.webp 400w, img/about-nina-800.webp 800w, img/about-nina-910.webp 910w" sizes="(min-width: 769px) 34vw, 70vw">
+            <img src="img/about-nina-800.png" srcset="img/about-nina-400.png 400w, img/about-nina-800.png 800w, img/about-nina-910.png 910w"
+                 sizes="(min-width: 769px) 34vw, 70vw" width="910" height="1441" loading="lazy" decoding="async"
+                 alt="Nina, smiling, sitting with her arms resting on her knees">
+          </picture>
+        </figure>
+        <div class="meet__text">
+          <h2 id="meet-title">Meet Nina</h2>
+          <p>
+            I'm Nina, and I'm the one actually making these bags, every single one, by hand.
+            No factory, no team, no outsourcing, just me, a hook, and cotton yarn I pick out myself.
+            I work on them between Slovakia and Belgium, usually one bag at a time, taking as long
+            as it takes rather than rushing to hit some number.
+          </p>
+          <p>
+            I started doing this because I liked making things with my hands, not because I set out
+            to run a brand, and that's still basically what this is, just with a name on it now.
+          </p>
+          <a class="pill" href="contact.html">say hi</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="reviews screen" aria-labelledby="reviews-title">
+      <div class="reviews__grid container">
+        <h2 class="reviews__title" id="reviews-title">Reviews</h2>
+
+        <ul class="reviews__list">
+          <li class="bubble bubble--1">
+            <blockquote>I'm so in love!</blockquote>
+            <p class="bubble__by">&mdash; T</p>
+          </li>
+          <li class="bubble bubble--2">
+            <blockquote>Wow, so beautiful</blockquote>
+            <p class="bubble__by">&mdash; N</p>
+          </li>
+          <li class="bubble bubble--3">
+            <blockquote>Omg, I didn't expect it to be so beautiful</blockquote>
+            <p class="bubble__by">&mdash; P</p>
+          </li>
+          <li class="bubble bubble--4">
+            <blockquote>I need more, this is amazing!</blockquote>
+            <p class="bubble__by">&mdash; S</p>
+          </li>
+          <li class="bubble bubble--5">
+            <blockquote>These are just amazing, exactly what I asked for! Thank you</blockquote>
+            <p class="bubble__by">&mdash; K</p>
+          </li>
+        </ul>
+
+        <picture class="reviews__phone">
+          <source type="image/avif" srcset="img/about-reviews-phone-450.avif 450w, img/about-reviews-phone-900.avif 900w" sizes="(min-width: 769px) 38vw, 90vw">
+          <source type="image/webp" srcset="img/about-reviews-phone-450.webp 450w, img/about-reviews-phone-900.webp 900w" sizes="(min-width: 769px) 38vw, 90vw">
+          <img src="img/about-reviews-phone-900.png" srcset="img/about-reviews-phone-450.png 450w, img/about-reviews-phone-900.png 900w" sizes="(min-width: 769px) 38vw, 90vw"
+               width="900" height="871" loading="lazy" decoding="async" alt="">
+        </picture>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer__top container">
+      <div class="footer__brand">
+        <p class="footer__title">Handmade bags</p>
+        <p class="footer__tagline">Made by hand, piece by piece.</p>
+      </div>
+      <nav class="footer__cols" aria-label="Footer">
+        <div>
+          <h3 class="footer__heading">Shop</h3>
+          <ul>
+            <li><a href="shop.html#crochet">Crochet</a></li>
+            <li><a href="shop.html#leather">Leather</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Studio</h3>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Care</h3>
+          <p>Care notes live on every page</p>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer__bottom container">
+      <div>
+        <p class="footer__copy">N I A N A &copy; 2026</p>
+        <p class="footer__credit">Fonts made from <a href="http://www.onlinewebfonts.com" rel="noopener" target="_blank">Web Fonts</a> is licensed by CC BY 4.0</p>
+      </div>
+      <ul class="footer__legal">
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="imprint.html">Imprint</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="cookies.html">Cookies</a></li>
+        <li><a href="https://www.instagram.com/" rel="noopener" target="_blank">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

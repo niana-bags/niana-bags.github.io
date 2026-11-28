@@ -1,0 +1,104 @@
+/* Text pages: Privacy (and later Imprint, Terms, Cookies) */
+
+.legal {
+  background: var(--paper);
+  padding-block: var(--space-xl);
+}
+
+.legal__inner {
+  max-width: 46rem;
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.legal__header {
+  display: grid;
+  gap: var(--space-sm);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px dashed rgb(50 50 50 / 0.35);
+}
+
+.legal__eyebrow {
+  font-size: var(--fs-small);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.legal h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+.legal__updated {
+  font-size: var(--fs-small);
+  color: var(--ink-soft);
+}
+
+.legal__summary {
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-card);
+  background: var(--pink);
+}
+
+.legal section {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.legal h2 {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+}
+
+.legal h3 {
+  margin: var(--space-xs) 0 0;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.legal p,
+.legal li,
+.legal dd {
+  font-weight: 300;
+}
+
+.legal strong {
+  font-weight: 500;
+}
+
+.legal ul {
+  display: grid;
+  gap: 0.35rem;
+  padding-left: 1.2rem;
+  list-style: disc;
+}
+
+.legal li::marker {
+  color: var(--pink-deep);
+}
+
+.legal a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.legal__list {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0;
+}
+
+.legal__list dt {
+  margin-top: var(--space-sm);
+  font-weight: 500;
+}
+
+.legal__list dd {
+  margin: 0;
+}
+
+.legal__more {
+  padding-top: var(--space-md);
+  border-top: 1px dashed rgb(50 50 50 / 0.35);
+  font-weight: 300;
+}

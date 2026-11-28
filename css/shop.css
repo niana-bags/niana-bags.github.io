@@ -1,0 +1,246 @@
+/* Shop page: title, filters, bag grid. Nav, footer and .bag-card come from sections.css */
+
+.shop {
+  background: var(--paper);
+}
+
+/* ---------- Title + filters ---------- */
+.shop-intro {
+  padding-block: calc(var(--space-xl) * 0.9) var(--space-lg);
+}
+
+.shop-intro__eyebrow {
+  font-size: var(--fs-small);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.shop-intro__title {
+  margin-top: 0.35rem;
+  font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+}
+
+.shop-intro__lead {
+  max-width: 34rem;
+  margin-top: var(--space-sm);
+  font-weight: 300;
+}
+
+.shop-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  margin-top: var(--space-lg);
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px dashed rgb(50 50 50 / 0.35);
+}
+
+/* Filters do nothing without JS, so keep their space but hide them until shop.js runs */
+.shop-filters:not(.is-ready) .shop-filters__group {
+  visibility: hidden;
+}
+
+.shop-filters__group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* Plain text filters, as in Canva: no pills, active one is dark and underlined */
+.shop-filters__btn {
+  min-height: 2.75rem;
+  padding: 0.4em 0;
+  margin-right: clamp(1.25rem, 3vw, 2.5rem);
+  border: 0;
+  background: none;
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  text-decoration: underline transparent;
+  text-underline-offset: 6px;
+  transition: color var(--dur) var(--ease), text-decoration-color var(--dur) var(--ease);
+}
+
+.shop-filters__btn:hover {
+  color: var(--ink);
+}
+
+.shop-filters__btn[aria-pressed="true"] {
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration-color: var(--ink);
+}
+
+.shop-filters__count {
+  font-size: var(--fs-small);
+  color: var(--ink-soft);
+  letter-spacing: 0.04em;
+}
+
+/* ---------- Grid ---------- */
+.shop-catalog {
+  padding-block: var(--space-md) var(--space-xl);
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1rem, 2.4vw, 2rem);
+}
+
+.shop-grid > li[hidden] {
+  display: none;
+}
+
+/* Fade cards in after a filter change (opacity/transform only) */
+.shop-grid.is-filtering > li:not([hidden]) {
+  animation: shop-card-in 420ms var(--ease) both;
+}
+
+@keyframes shop-card-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ---------- Card (extends .bag-card) ---------- */
+.shop-card {
+  position: relative;
+  height: 100%;
+  align-content: start;
+}
+
+/* Undo the homepage's height caps so every photo is a clean 4:5 */
+.shop-grid .bag-card__media img {
+  aspect-ratio: 4 / 5;
+  max-height: none;
+}
+
+.shop-card .bag-card__name {
+  line-height: 1.3;
+}
+
+/* Two lines, as in Canva: colour on top, type underneath */
+.bag-card__type {
+  display: block;
+  font-size: 0.8125em;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+
+/* Small arrow-only pill, as in the Canva design */
+.shop-card__ask {
+  align-self: center;
+  padding: 0.5em 0.85em;
+}
+
+.shop-card:hover .shop-card__ask {
+  background: var(--pink-deep);
+}
+
+.shop-card:hover .shop-card__ask::after {
+  transform: translateX(4px);
+}
+
+.shop-card__new {
+  position: absolute;
+  top: 1.1rem;
+  left: 1.1rem;
+  padding: 0.15rem 0.65rem;
+  border-radius: var(--radius-pill);
+  background: var(--pink);
+  box-shadow: 0 4px 12px rgb(50 50 50 / 0.15);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* Alternate the tilt on hover so the grid feels hand-placed */
+.shop-grid > li:nth-child(even) .bag-card:hover {
+  transform: translateY(-6px) rotate(0.6deg);
+}
+
+.shop-card:focus-visible {
+  outline-offset: 4px;
+  border-radius: calc(var(--radius-card) + 4px);
+}
+
+.shop-catalog__more {
+  margin-top: var(--space-xl);
+  font-family: var(--font-head);
+  font-size: var(--fs-h2);
+  line-height: 1.1;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1100px) {
+  .shop-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .shop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .shop-filters {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  /* sections.css flattens hover on phones; keep the tilt off here too */
+  .shop-grid > li:nth-child(even) .bag-card:hover {
+    transform: none;
+  }
+}
+
+/* Small phones: two compact columns */
+@media (max-width: 420px) {
+  .shop-grid {
+    gap: 0.75rem;
+  }
+
+  .shop-card {
+    gap: 0.5rem 0.35rem;
+    padding: 0.4rem 0.4rem 0.6rem;
+  }
+
+  .shop-card .bag-card__name {
+    padding-left: 0.2rem;
+    font-size: var(--fs-small);
+  }
+
+  .shop-card__ask {
+    padding: 0.45em 0.65em;
+  }
+
+  .shop-card__new {
+    top: 0.75rem;
+    left: 0.75rem;
+  }
+
+  .shop-filters__btn {
+    margin-right: 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shop-grid.is-filtering > li:not([hidden]) {
+    animation: none;
+  }
+
+  .bag-card:hover,
+  .shop-grid > li:nth-child(even) .bag-card:hover,
+  .bag-card:hover .bag-card__media img {
+    transform: none;
+  }
+}

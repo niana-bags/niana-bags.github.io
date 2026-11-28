@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="js/lang.js"></script>
+  <title>Shop handmade bags — NIANA</title>
+  <meta name="description" content="Handmade crochet and leather bags by Nina. Every bag is one of a kind. Message us to get yours.">
+  <meta name="theme-color" content="#ffbecc">
+  <link rel="icon" type="image/png" href="img/logo-na-96.png">
+
+  <link rel="preload" href="fonts/soli-px-bold.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <link rel="stylesheet" href="css/bag-dialog.css">
+  <script src="js/i18n-sk.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/nav.js" defer></script>
+  <script src="js/shop.js" defer></script>
+  <script src="js/bag-details.js" defer></script>
+  <script src="js/bag-galleries.js" defer></script>
+  <script src="js/bag-gallery.js" defer></script>
+  <script src="js/bag-dialog.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-header" data-header>
+    <nav class="nav container" aria-label="Main">
+      <a class="nav__logo" href="index.html" aria-label="NIANA, home">
+        <picture>
+          <source type="image/avif" srcset="img/logo-na-96.avif 96w, img/logo-na-188.avif 188w" sizes="80px">
+          <source type="image/webp" srcset="img/logo-na-96.webp 96w, img/logo-na-188.webp 188w" sizes="80px">
+          <img src="img/logo-na-188.png" srcset="img/logo-na-96.png 96w, img/logo-na-188.png 188w" sizes="80px"
+               width="188" height="110" alt="">
+        </picture>
+      </a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <div class="nav__menu" id="nav-menu" data-nav-menu>
+        <ul class="nav__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html" aria-current="page">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <p class="nav__lang" aria-label="Language">
+          <span aria-current="true">EN</span><span aria-hidden="true">/</span><span>SK</span>
+        </p>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="shop">
+    <!-- ============ TITLE + FILTERS ============ -->
+    <section class="shop-intro" aria-labelledby="shop-title">
+      <div class="container">
+        <p class="shop-intro__eyebrow">Shop</p>
+        <h1 class="shop-intro__title" id="shop-title">Handmade bags</h1>
+
+        <div class="shop-filters" data-shop-filters>
+          <div class="shop-filters__group" role="group" aria-label="Filter bags by type">
+            <button class="shop-filters__btn" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="shop-filters__btn" type="button" data-filter="crochet" aria-pressed="false">Crochet</button>
+            <button class="shop-filters__btn" type="button" data-filter="leather" aria-pressed="false">Leather</button>
+          </div>
+          <p class="shop-filters__count" role="status" aria-live="polite" data-shop-count>15 bags</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BAG GRID ============ -->
+    <section class="shop-catalog" aria-label="Bags">
+      <div class="container">
+        <ul class="shop-grid" data-shop-grid>
+          <li data-type="crochet">
+            <a class="bag-card shop-card" href="#bag-burgundy-crochet" data-bag="burgundy-crochet" aria-haspopup="dialog" style="--focus-y: 35%">
+              <picture class="bag-card__media">
+                <source type="image/avif" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-burgundy-crochet-400.avif 400w, img/shop-burgundy-crochet-800.avif 800w, img/shop-burgundy-crochet-1200.avif 1200w">
+                <source type="image/webp" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-burgundy-crochet-400.webp 400w, img/shop-burgundy-crochet-800.webp 800w, img/shop-burgundy-crochet-1200.webp 1200w">
+                <img src="img/shop-burgundy-crochet-800.jpg" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-burgundy-crochet-400.jpg 400w, img/shop-burgundy-crochet-800.jpg 800w, img/shop-burgundy-crochet-1200.jpg 1200w"
+                     width="1200" height="1921" loading="eager" decoding="async" alt="Burgundy crochet bag with a gold bead chain, held open by a hand wearing colourful rings">
+              </picture>
+              <span class="bag-card__name">Burgundy <span class="bag-card__type">crochet</span></span>
+              <span class="pill shop-card__ask"><span class="visually-hidden">see details</span></span>
+            </a>
+          </li>
+          <li data-type="crochet">
+            <a class="bag-card shop-card" href="#bag-baby-pink-crochet" data-bag="baby-pink-crochet" aria-haspopup="dialog" style="--focus-y: 60%">
+              <picture class="bag-card__media">
+                <source type="image/avif" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-baby-pink-crochet-400.avif 400w, img/shop-baby-pink-crochet-800.avif 800w, img/shop-baby-pink-crochet-1200.avif 1200w">
+                <source type="image/webp" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-baby-pink-crochet-400.webp 400w, img/shop-baby-pink-crochet-800.webp 800w, img/shop-baby-pink-crochet-1200.webp 1200w">
+                <img src="img/shop-baby-pink-crochet-800.jpg" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-baby-pink-crochet-400.jpg 400w, img/shop-baby-pink-crochet-800.jpg 800w, img/shop-baby-pink-crochet-1200.jpg 1200w"
+                     width="1200" height="2135" loading="eager" decoding="async" alt="Baby pink crochet bag held by its handles above cobblestones">
+              </picture>
+              <span class="bag-card__name">Baby pink <span class="bag-card__type">crochet</span></span>
+              <span class="pill shop-card__ask"><span class="visually-hidden">see details</span></span>
+            </a>
+          </li>
+          <li data-type="leather">
+            <a class="bag-card shop-card" href="#bag-navy-blue-leather" data-bag="navy-blue-leather" aria-haspopup="dialog" style="--focus-y: 65%">
+              <picture class="bag-card__media">
+                <source type="image/avif" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/explore-leather-400.avif 400w, img/explore-leather-800.avif 800w, img/explore-leather-1151.avif 1151w">
+                <source type="image/webp" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/explore-leather-400.webp 400w, img/explore-leather-800.webp 800w, img/explore-leather-1151.webp 1151w">
+                <img src="img/explore-leather-800.jpg" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/explore-leather-400.jpg 400w, img/explore-leather-800.jpg 800w, img/explore-leather-1151.jpg 1151w"
+                     width="1151" height="2048" loading="eager" decoding="async" alt="Navy blue leather shoulder bag on someone crouching by a wooden door">
+              </picture>
+              <span class="bag-card__name">Navy blue <span class="bag-card__type">leather</span></span>
+              <span class="pill shop-card__ask"><span class="visually-hidden">see details</span></span>
+            </a>
+          </li>
+          <li data-type="crochet">
+            <a class="bag-card shop-card" href="#bag-pine-green-crochet" data-bag="pine-green-crochet" aria-haspopup="dialog" style="--focus-y: 55%">
+              <picture class="bag-card__media">
+                <source type="image/avif" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-pine-green-crochet-400.avif 400w, img/shop-pine-green-crochet-800.avif 800w, img/shop-pine-green-crochet-1151.avif 1151w">
+                <source type="image/webp" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-pine-green-crochet-400.webp 400w, img/shop-pine-green-crochet-800.webp 800w, img/shop-pine-green-crochet-1151.webp 1151w">
+                <img src="img/shop-pine-green-crochet-800.jpg" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-pine-green-crochet-400.jpg 400w, img/shop-pine-green-crochet-800.jpg 800w, img/shop-pine-green-crochet-1151.jpg 1151w"
+                     width="1151" height="2048" loading="eager" decoding="async" alt="Pine green crochet bag worn on the shoulder with a long braided strap">
+              </picture>
+              <span class="bag-card__name">Pine green <span class="bag-card__type">crochet</span></span>
+              <span class="pill shop-card__ask"><span class="visually-hidden">see details</span></span>
+            </a>
+          </li>
+          <li data-type="leather">
+            <a class="bag-card shop-card" href="#bag-baby-pink-leather" data-bag="baby-pink-leather" aria-haspopup="dialog" style="--focus-y: 78%">
+              <picture class="bag-card__media">
+                <source type="image/avif" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-baby-pink-leather-400.avif 400w, img/shop-baby-pink-leather-800.avif 800w, img/shop-baby-pink-leather-1151.avif 1151w">
+                <source type="image/webp" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-baby-pink-leather-400.webp 400w, img/shop-baby-pink-leather-800.webp 800w, img/shop-baby-pink-leather-1151.webp 1151w">
+                <img src="img/shop-baby-pink-leather-800.jpg" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-baby-pink-leather-400.jpg 400w, img/shop-baby-pink-leather-800.jpg 800w, img/shop-baby-pink-leather-1151.jpg 1151w"
+                     width="1151" height="2048" loading="lazy" decoding="async" alt="Baby pink leather bag carried across a tram crossing in the city">
+              </picture>
+              <span class="bag-card__name">Baby pink <span class="bag-card__type">leather</span></span>
+              <span class="pill shop-card__ask"><span class="visually-hidden">see details</span></span>
+            </a>
+          </li>
+          <li data-type="crochet">
+            <a class="bag-card shop-card" href="#bag-cuba-custom-crochet" data-bag="cuba-custom-crochet" aria-haspopup="dialog" style="--focus-y: 62%">
+              <picture class="bag-card__media">
+                <source type="image/avif" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-cuba-custom-crochet-400.avif 400w, img/shop-cuba-custom-crochet-800.avif 800w, img/shop-cuba-custom-crochet-1200.avif 1200w">
+                <source type="image/webp" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-cuba-custom-crochet-400.webp 400w, img/shop-cuba-custom-crochet-800.webp 800w, img/shop-cuba-custom-crochet-1200.webp 1200w">
+                <img src="img/shop-cuba-custom-crochet-800.jpg" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-cuba-custom-crochet-400.jpg 400w, img/shop-cuba-custom-crochet-800.jpg 800w, img/shop-cuba-custom-crochet-1200.jpg 1200w"
+                     width="1200" height="2133" loading="lazy" decoding="async" alt="Custom crochet bag in the blue, white and red of the Cuban flag, on a window ledge">
+              </picture>
+              <span class="bag-card__name">Cuba custom <span class="bag-card__type">crochet</span></span>
+              <span class="pill shop-card__ask"><span class="visually-hidden">see details</span></span>
+            </a>
+          </li>
+          <li data-type="crochet">
+            <a class="bag-card shop-card" href="#bag-wine-red-crochet" data-bag="wine-red-crochet" aria-haspopup="dialog" style="--focus-y: 50%">
+              <picture class="bag-card__media">
+                <source type="image/avif" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-wine-red-crochet-400.avif 400w, img/shop-wine-red-crochet-800.avif 800w, img/shop-wine-red-crochet-1200.avif 1200w">
+                <source type="image/webp" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-wine-red-crochet-400.webp 400w, img/shop-wine-red-crochet-800.webp 800w, img/shop-wine-red-crochet-1200.webp 1200w">
+                <img src="img/shop-wine-red-crochet-800.jpg" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-wine-red-crochet-400.jpg 400w, img/shop-wine-red-crochet-800.jpg 800w, img/shop-wine-red-crochet-1200.jpg 1200w"
+                     width="1200" height="1601" loading="lazy" decoding="async" alt="Wine red crochet bag with a gold NIANA label, worn crossbody over a white blazer">
+              </picture>
+              <span class="bag-card__name">Wine red <span class="bag-card__type">crochet</span></span>
+              <span class="pill shop-card__ask"><span class="visually-hidden">see details</span></span>
+            </a>
+          </li>
+          <li data-type="crochet">
+            <a class="bag-card shop-card" href="#bag-triangle-black-crochet" data-bag="triangle-black-crochet" aria-haspopup="dialog" style="--focus-y: 62%">
+              <picture class="bag-card__media">
+                <source type="image/avif" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-triangle-black-crochet-400.avif 400w, img/shop-triangle-black-crochet-800.avif 800w, img/shop-triangle-black-crochet-1151.avif 1151w">
+                <source type="image/webp" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-triangle-black-crochet-400.webp 400w, img/shop-triangle-black-crochet-800.webp 800w, img/shop-triangle-black-crochet-1151.webp 1151w">
+                <img src="img/shop-triangle-black-crochet-800.jpg" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-triangle-black-crochet-400.jpg 400w, img/shop-triangle-black-crochet-800.jpg 800w, img/shop-triangle-black-crochet-1151.jpg 1151w"
+                     width="1151" height="2048" loading="lazy" decoding="async" alt="Black crochet bag with white trim on the shoulder of someone crouching in a doorway">
+              </picture>
+              <span class="bag-card__name">Triangle black <span class="bag-card__type">crochet</span></span>
+              <span class="pill shop-card__ask"><span class="visually-hidden">see details</span></span>
+            </a>
+          </li>
+          <li data-type="crochet">
+            <a class="bag-card shop-card" href="#bag-fluffy-blue-crochet" data-bag="fluffy-blue-crochet" aria-haspopup="dialog" style="--focus-y: 50%">
+              <picture class="bag-card__media">
+                <source type="image/avif" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-fluffy-blue-crochet-400.avif 400w, img/shop-fluffy-blue-crochet-800.avif 800w, img/shop-fluffy-blue-crochet-1200.avif 1200w">
+                <source type="image/webp" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-fluffy-blue-crochet-400.webp 400w, img/shop-fluffy-blue-crochet-800.webp 800w, img/shop-fluffy-blue-crochet-1200.webp 1200w">
+                <img src="img/shop-fluffy-blue-crochet-800.jpg" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-fluffy-blue-crochet-400.jpg 400w, img/shop-fluffy-blue-crochet-800.jpg 800w, img/shop-fluffy-blue-crochet-1200.jpg 1200w"
+                     width="1200" height="1600" loading="lazy" decoding="async" alt="Fluffy light blue crochet bag held in front of a white blazer">
+              </picture>
+              <span class="bag-card__name">Fluffy blue <span class="bag-card__type">crochet</span></span>
+              <span class="pill shop-card__ask"><span class="visually-hidden">see details</span></span>
+            </a>
+          </li>
+          <li data-type="crochet">
+            <a class="bag-card shop-card" href="#bag-white-crochet" data-bag="white-crochet" aria-haspopup="dialog" style="--focus-y: 35%">
+              <picture class="bag-card__media">
+                <source type="image/avif" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-white-crochet-400.avif 400w, img/shop-white-crochet-800.avif 800w, img/shop-white-crochet-1200.avif 1200w">
+                <source type="image/webp" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-white-crochet-400.webp 400w, img/shop-white-crochet-800.webp 800w, img/shop-white-crochet-1200.webp 1200w">
+                <img src="img/shop-white-crochet-800.jpg" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-white-crochet-400.jpg 400w, img/shop-white-crochet-800.jpg 800w, img/shop-white-crochet-1200.jpg 1200w"
+                     width="1200" height="2135" loading="lazy" decoding="async" alt="White crochet shoulder bag carried over a dark outfit">
+              </picture>
+              <span class="bag-card__name">White <span class="bag-card__type">crochet</span></span>
+              <span class="pill shop-card__ask"><span class="visually-hidden">see details</span></span>
+            </a>
+          </li>
+          <li data-type="crochet">
+            <a class="bag-card shop-card" href="#bag-matcha-green-crochet" data-bag="matcha-green-crochet" aria-haspopup="dialog" style="--focus-y: 50%">
+              <picture class="bag-card__media">
+                <source type="image/avif" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-matcha-green-crochet-400.avif 400w, img/shop-matcha-green-crochet-800.avif 800w, img/shop-matcha-green-crochet-1200.avif 1200w">
+                <source type="image/webp" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-matcha-green-crochet-400.webp 400w, img/shop-matcha-green-crochet-800.webp 800w, img/shop-matcha-green-crochet-1200.webp 1200w">
+                <img src="img/shop-matcha-green-crochet-800.jpg" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-matcha-green-crochet-400.jpg 400w, img/shop-matcha-green-crochet-800.jpg 800w, img/shop-matcha-green-crochet-1200.jpg 1200w"
+                     width="1200" height="1500" loading="lazy" decoding="async" alt="Matcha green crochet bag held by its handles">
+              </picture>
+              <span class="bag-card__name">Matcha green <span class="bag-card__type">crochet</span></span>
+              <span class="pill shop-card__ask"><span class="visually-hidden">see details</span></span>
+            </a>
+          </li>
+          <li data-type="crochet">
+            <a class="bag-card shop-card" href="#bag-dark-blue-crochet" data-bag="dark-blue-crochet" aria-haspopup="dialog" style="--focus-y: 50%">
+              <picture class="bag-card__media">
+                <source type="image/avif" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-dark-blue-crochet-400.avif 400w, img/shop-dark-blue-crochet-800.avif 800w, img/shop-dark-blue-crochet-1200.avif 1200w">
+                <source type="image/webp" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-dark-blue-crochet-400.webp 400w, img/shop-dark-blue-crochet-800.webp 800w, img/shop-dark-blue-crochet-1200.webp 1200w">
+                <img src="img/shop-dark-blue-crochet-800.jpg" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/shop-dark-blue-crochet-400.jpg 400w, img/shop-dark-blue-crochet-800.jpg 800w, img/shop-dark-blue-crochet-1200.jpg 1200w"
+                     width="1200" height="1600" loading="lazy" decoding="async" alt="Dark blue crochet bag with a gold label against a cream fluffy coat">
+              </picture>
+              <span class="bag-card__name">Dark blue <span class="bag-card__type">crochet</span></span>
+              <span class="pill shop-card__ask"><span class="visually-hidden">see details</span></span>
+            </a>
+          </li>
+          <li data-type="crochet">
+            <a class="bag-card shop-card" href="#bag-brown-crochet" data-bag="brown-crochet" aria-haspopup="dialog" style="--focus-y: 55%">
+              <picture class="bag-card__media">
+                <source type="image/avif" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/brown-crochet-400.avif 400w, img/brown-crochet-800.avif 800w, img/brown-crochet-1200.avif 1200w">
+                <source type="image/webp" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/brown-crochet-400.webp 400w, img/brown-crochet-800.webp 800w, img/brown-crochet-1200.webp 1200w">
+                <img src="img/brown-crochet-800.jpg" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/brown-crochet-400.jpg 400w, img/brown-crochet-800.jpg 800w, img/brown-crochet-1200.jpg 1200w"
+                     width="1200" height="2135" loading="lazy" decoding="async" alt="Brown crochet handbag with gold thread, held by its braided handle">
+              </picture>
+              <span class="shop-card__new">new</span>
+              <span class="bag-card__name">Brown <span class="bag-card__type">crochet</span></span>
+              <span class="pill shop-card__ask"><span class="visually-hidden">see details</span></span>
+            </a>
+          </li>
+          <li data-type="crochet">
+            <a class="bag-card shop-card" href="#bag-purple-crochet" data-bag="purple-crochet" aria-haspopup="dialog" style="--focus-y: 52%">
+              <picture class="bag-card__media">
+                <source type="image/avif" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/purple-crochet-400.avif 400w, img/purple-crochet-800.avif 800w, img/purple-crochet-1200.avif 1200w">
+                <source type="image/webp" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/purple-crochet-400.webp 400w, img/purple-crochet-800.webp 800w, img/purple-crochet-1200.webp 1200w">
+                <img src="img/purple-crochet-800.jpg" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/purple-crochet-400.jpg 400w, img/purple-crochet-800.jpg 800w, img/purple-crochet-1200.jpg 1200w"
+                     width="1200" height="2135" loading="lazy" decoding="async" alt="Purple crochet handbag with a gold NIANA label, held by its handle">
+              </picture>
+              <span class="shop-card__new">new</span>
+              <span class="bag-card__name">Purple <span class="bag-card__type">crochet</span></span>
+              <span class="pill shop-card__ask"><span class="visually-hidden">see details</span></span>
+            </a>
+          </li>
+          <li data-type="crochet">
+            <a class="bag-card shop-card" href="#bag-green-crochet" data-bag="green-crochet" aria-haspopup="dialog" style="--focus-y: 45%">
+              <picture class="bag-card__media">
+                <source type="image/avif" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/green-crochet-400.avif 400w, img/green-crochet-800.avif 800w, img/green-crochet-1200.avif 1200w">
+                <source type="image/webp" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/green-crochet-400.webp 400w, img/green-crochet-800.webp 800w, img/green-crochet-1200.webp 1200w">
+                <img src="img/green-crochet-800.jpg" sizes="(min-width: 1240px) 280px, (min-width: 1101px) 23vw, (min-width: 769px) 30vw, 46vw" srcset="img/green-crochet-400.jpg 400w, img/green-crochet-800.jpg 800w, img/green-crochet-1200.jpg 1200w"
+                     width="1200" height="2136" loading="lazy" decoding="async" alt="Dark green crochet shoulder bag with a gold NIANA label">
+              </picture>
+              <span class="shop-card__new">new</span>
+              <span class="bag-card__name">Green <span class="bag-card__type">crochet</span></span>
+              <span class="pill shop-card__ask"><span class="visually-hidden">see details</span></span>
+            </a>
+          </li>
+        </ul>
+        <p class="shop-catalog__more">more coming soon...</p>
+      </div>
+    </section>
+    <!-- ============ BAG DETAIL (filled in by js/bag-dialog.js) ============ -->
+    <dialog class="bag-dialog" aria-labelledby="bag-dialog-title" data-bag-dialog>
+      <button class="bag-dialog__close" type="button" data-dialog-close>
+        <span aria-hidden="true">&times;</span><span class="visually-hidden">Close</span>
+      </button>
+      <div class="bag-dialog__media" data-dialog-media></div>
+      <div class="bag-dialog__body">
+        <p class="bag-dialog__type" data-dialog-type></p>
+        <h2 class="bag-dialog__title" id="bag-dialog-title" data-dialog-title></h2>
+        <p class="bag-dialog__desc" data-dialog-desc></p>
+        <p class="bag-dialog__note">One of one: made once, by hand, and never repeated.</p>
+        <ul class="gallery__thumbs" aria-label="All photos" data-dialog-thumbs></ul>
+        <button class="bag-dialog__care-btn" type="button" aria-expanded="false" aria-controls="bag-dialog-care" data-care-toggle>Care</button>
+        <div class="bag-dialog__care" id="bag-dialog-care" hidden data-care-panel>
+          <h3 data-care-title></h3>
+          <ul data-care-list></ul>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer__top container">
+      <div class="footer__brand">
+        <p class="footer__title">Handmade bags</p>
+        <p class="footer__tagline">Made by hand, piece by piece.</p>
+      </div>
+      <nav class="footer__cols" aria-label="Footer">
+        <div>
+          <h3 class="footer__heading">Shop</h3>
+          <ul>
+            <li><a href="shop.html#crochet">Crochet</a></li>
+            <li><a href="shop.html#leather">Leather</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Studio</h3>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Care</h3>
+          <p>Care notes live on every page</p>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer__bottom container">
+      <div>
+        <p class="footer__copy">N I A N A &copy; 2026</p>
+        <p class="footer__credit">Fonts made from <a href="http://www.onlinewebfonts.com" rel="noopener" target="_blank">Web Fonts</a> is licensed by CC BY 4.0</p>
+      </div>
+      <ul class="footer__legal">
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="imprint.html">Imprint</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="cookies.html">Cookies</a></li>
+        <li><a href="https://www.instagram.com/" rel="noopener" target="_blank">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Security policy first, so it covers every script and request below it -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="js/lang.js"></script>
+  <title>Contact NIANA — get in touch with Nina</title>
+  <meta name="description" content="Questions, custom orders, or want one of the bags? Send Nina a message. She reads everything herself.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#ffbecc">
+  <link rel="icon" type="image/png" href="img/logo-na-96.png">
+
+  <link rel="preload" href="fonts/soli-px-bold.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <script src="js/i18n-sk.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/contact.js" defer></script>
+  <script src="js/nav.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-header" data-header>
+    <nav class="nav container" aria-label="Main">
+      <a class="nav__logo" href="index.html" aria-label="NIANA, home">
+        <picture>
+          <source type="image/avif" srcset="img/logo-na-96.avif 96w, img/logo-na-188.avif 188w" sizes="80px">
+          <source type="image/webp" srcset="img/logo-na-96.webp 96w, img/logo-na-188.webp 188w" sizes="80px">
+          <img src="img/logo-na-188.png" srcset="img/logo-na-96.png 96w, img/logo-na-188.png 188w" sizes="80px"
+               width="188" height="110" alt="">
+        </picture>
+      </a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <div class="nav__menu" id="nav-menu" data-nav-menu>
+        <ul class="nav__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+        <p class="nav__lang" aria-label="Language">
+          <span aria-current="true">EN</span><span aria-hidden="true">/</span><span>SK</span>
+        </p>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="contact">
+    <section class="contact-page screen" aria-labelledby="contact-title">
+      <div class="contact-page__inner container">
+        <header class="contact-page__intro">
+          <p class="contact-eyebrow">Contact</p>
+          <h1 id="contact-title">Get in touch</h1>
+          <p>
+            Got a question, want something custom made, or just want to say hi? Reach out,
+            I read everything myself and I'll get back to you personally, usually within a day or two.
+            <span class="contact-email" data-email-user="ninahaj.work" data-email-domain="gmail.com" hidden>
+              You can also email me directly at <a data-email-link href="#"></a>.
+            </span>
+          </p>
+          <p>
+            Niana bags aren't sold directly through this website right now, so if you want to get
+            your hands on one, message me here or on Instagram and I'll help you sort it out from there.
+          </p>
+        </header>
+
+        <!--
+          Messages go from the visitor's browser straight to Web3Forms over HTTPS,
+          which emails them to Nina. Nothing is stored on this website.
+          The access key below is public by design (it can only send email to Nina).
+        -->
+        <form class="contact-form" action="https://api.web3forms.com/submit" method="POST"
+              data-contact-form novalidate>
+          <input type="hidden" name="access_key" value="fb17c0dc-bb89-4085-809c-15aeb4a017e9">
+          <input type="hidden" name="subject" value="New message from the NIANA website">
+          <input type="hidden" name="from_name" value="NIANA website">
+          <input type="hidden" name="bag" value="" data-bag-field>
+
+          <!-- Spam trap: hidden from people, bots fill it in -->
+          <div class="contact-form__trap" aria-hidden="true">
+            <label>Leave this empty <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
+          </div>
+
+          <p class="contact-form__bag" data-bag-note hidden>
+            Asking about: <strong data-bag-name></strong>
+          </p>
+
+          <div class="contact-form__row">
+            <div class="field">
+              <label for="cf-name">Name <span aria-hidden="true">*</span></label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="100">
+              <p class="field__error" id="cf-name-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="cf-email">Email <span aria-hidden="true">*</span></label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="254"
+                     inputmode="email" spellcheck="false">
+              <p class="field__error" id="cf-email-error" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="cf-message">Comments <span aria-hidden="true">*</span></label>
+            <textarea id="cf-message" name="message" rows="6" required minlength="5" maxlength="3000"></textarea>
+            <p class="field__error" id="cf-message-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="cf-instagram">Instagram nick <span class="field__optional">(optional)</span></label>
+            <input id="cf-instagram" name="instagram" type="text" autocomplete="off" maxlength="31"
+                   spellcheck="false" pattern="@?[A-Za-z0-9._]{1,30}" placeholder="@yourname">
+            <p class="field__error" id="cf-instagram-error" aria-live="polite"></p>
+          </div>
+
+          <p class="contact-form__privacy">
+            Your details are only used to reply to you. They're sent securely to my inbox
+            and not stored on this website. <a href="privacy.html">Privacy</a>
+          </p>
+
+          <button class="pill contact-form__submit" type="submit" data-submit>Submit</button>
+          <p class="contact-form__status" role="status" aria-live="polite" data-status></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer__top container">
+      <div class="footer__brand">
+        <p class="footer__title">Handmade bags</p>
+        <p class="footer__tagline">Made by hand, piece by piece.</p>
+      </div>
+      <nav class="footer__cols" aria-label="Footer">
+        <div>
+          <h3 class="footer__heading">Shop</h3>
+          <ul>
+            <li><a href="shop.html#crochet">Crochet</a></li>
+            <li><a href="shop.html#leather">Leather</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Studio</h3>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Care</h3>
+          <p>Care notes live on every page</p>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer__bottom container">
+      <div>
+        <p class="footer__copy">N I A N A &copy; 2026</p>
+        <p class="footer__credit">Fonts made from <a href="http://www.onlinewebfonts.com" rel="noopener" target="_blank">Web Fonts</a> is licensed by CC BY 4.0</p>
+      </div>
+      <ul class="footer__legal">
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="imprint.html">Imprint</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="cookies.html">Cookies</a></li>
+        <li><a href="https://www.instagram.com/" rel="noopener" target="_blank">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

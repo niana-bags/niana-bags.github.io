@@ -1,0 +1,186 @@
+/* Contact page: intro + form (Canva page 4) */
+
+.contact-page {
+  background: var(--paper);
+}
+
+.contact-page__inner {
+  display: grid;
+  gap: var(--space-lg);
+  max-width: 52rem;
+}
+
+.contact-page__intro {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.contact-eyebrow {
+  font-size: var(--fs-small);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.contact-page h1 {
+  font-size: clamp(2.75rem, 5.5vw, 4.5rem);
+}
+
+.contact-page__intro p:not(.contact-eyebrow) {
+  font-weight: 300;
+}
+
+.contact-email a {
+  font-weight: 500;
+  text-decoration: underline dashed;
+  text-underline-offset: 4px;
+}
+
+/* ---------- Form ---------- */
+.contact-form {
+  display: grid;
+  gap: var(--space-md);
+  width: min(100%, 40rem);
+  margin-inline: auto;
+}
+
+.contact-form__row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+
+.field {
+  position: relative;
+  display: grid;
+}
+
+/* Label sits inside the top of the box, as in Canva */
+.field label {
+  position: absolute;
+  top: 0.65rem;
+  left: 0.9rem;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
+.field__optional {
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 300;
+  color: var(--ink-soft);
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 1.75rem 0.9rem 0.65rem;
+  border: 1.5px solid var(--pink);
+  border-radius: 6px;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9375rem;
+  transition: border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 10rem;
+}
+
+.field input::placeholder {
+  color: #9a9a9a;
+}
+
+.field input:focus-visible,
+.field textarea:focus-visible {
+  outline: none;
+  border-color: var(--pink-deep);
+  box-shadow: 0 0 0 3px rgb(255 190 204 / 0.55);
+}
+
+.field [aria-invalid="true"] {
+  border-color: #c2410c;
+}
+
+.field__error {
+  min-height: 1.1rem;
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  color: #b4370a;
+}
+
+.field__error:empty {
+  min-height: 0;
+  margin: 0;
+}
+
+.contact-form__bag {
+  justify-self: start;
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--radius-pill);
+  background: var(--pink);
+  font-size: var(--fs-small);
+}
+
+.contact-form__privacy {
+  font-size: 0.75rem;
+  font-weight: 300;
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+.contact-form__privacy a {
+  text-decoration: underline;
+}
+
+.contact-form__submit {
+  justify-self: center;
+  min-width: 11rem;
+  justify-content: center;
+  border: 0;
+  cursor: pointer;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.contact-form__submit::after {
+  display: none;
+}
+
+.contact-form__submit:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.contact-form__status {
+  min-height: 1.5rem;
+  text-align: center;
+  font-size: var(--fs-small);
+  font-weight: 500;
+}
+
+.contact-form__status[data-kind="error"] {
+  color: #b4370a;
+}
+
+/* Spam trap: kept out of sight and out of the tab order */
+.contact-form__trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+@media (max-width: 600px) {
+  .contact-form__row {
+    grid-template-columns: 1fr;
+  }
+}

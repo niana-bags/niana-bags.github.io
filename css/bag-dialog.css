@@ -1,0 +1,365 @@
+/* Bag detail window (shop.html)
+   The photo always shows whole, as tall as the screen allows. The window is
+   only as wide as that photo plus the text column, so tall photos give a
+   narrow window and wider photos a wider one. */
+
+html:has(.bag-dialog[open]) {
+  overflow: hidden;
+}
+
+.bag-dialog {
+  --edge: 1rem;                  /* gap between window and screen edge */
+  --pad: 0.75rem;                /* white frame around the photo */
+  --text-col: 24rem;
+  --photo-h: calc(100svh - 2 * var(--edge) - 2 * var(--pad));
+  width: fit-content; /* shrink to photo + text, don't stretch across the screen */
+  max-width: calc(100vw - 2 * var(--edge));
+  height: calc(100svh - 2 * var(--edge));
+  max-height: none;
+  padding: 0;
+  border: 0;
+  border-radius: calc(var(--radius-card) + 6px);
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 30px 80px rgb(30 30 30 / 0.35);
+  overflow: hidden;
+}
+
+.bag-dialog[open] {
+  display: grid;
+  grid-template-columns: auto minmax(16rem, var(--text-col));
+  animation: dialog-in 320ms var(--ease) both;
+}
+
+.bag-dialog::backdrop {
+  background: rgb(50 50 50 / 0.6);
+  backdrop-filter: blur(4px);
+}
+
+/* ---------- Photo column ---------- */
+.bag-dialog__media {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  padding: var(--pad);
+  background: var(--white);
+}
+
+/* Single photo (bag without a gallery) */
+.bag-dialog__picture img {
+  width: auto;
+  max-width: calc(100vw - 2 * var(--edge) - var(--text-col) - 2 * var(--pad));
+  height: var(--photo-h);
+  object-fit: contain;
+  border-radius: var(--radius-card);
+}
+
+/* ---------- Gallery ---------- */
+.gallery {
+  position: relative;
+  /* width = photo height x the bag's widest photo ratio, capped by the screen */
+  width: min(
+    calc(var(--photo-h) * var(--ratio, 0.5625)),
+    calc(100vw - 2 * var(--edge) - var(--text-col) - 2 * var(--pad))
+  );
+}
+
+.gallery__track {
+  display: flex;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  border-radius: var(--radius-card);
+}
+
+.gallery__track::-webkit-scrollbar {
+  display: none;
+}
+
+.gallery__slide {
+  flex: 0 0 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--photo-h);
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+}
+
+.gallery__slide picture {
+  display: contents;
+}
+
+/* Full height, width follows the photo's own shape, so the rounded corners
+   sit on the photo itself (not on empty space around it). */
+.gallery__slide img {
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+}
+
+.gallery__nav {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.9);
+  box-shadow: 0 4px 14px rgb(50 50 50 / 0.18);
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition: background-color var(--dur) var(--ease), opacity var(--dur) var(--ease);
+}
+
+.gallery__nav--prev { left: 0.5rem; }
+.gallery__nav--next { right: 0.5rem; }
+
+.gallery__nav:hover {
+  background: var(--pink);
+}
+
+.gallery__nav:disabled {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.gallery__count {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: var(--radius-pill);
+  background: rgb(255 255 255 / 0.9);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Thumbnails live in the text column so the photo can use the full height */
+.gallery__thumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.gallery__thumbs:empty {
+  display: none;
+}
+
+.gallery__thumb {
+  display: block;
+  width: 3.25rem;
+  height: 4.25rem;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: none;
+  overflow: hidden;
+  opacity: 0.55;
+  cursor: pointer;
+  transition: opacity var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+
+.gallery__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery__thumb:hover {
+  opacity: 0.85;
+}
+
+.gallery__thumb[aria-current="true"] {
+  border-color: var(--pink-deep);
+  opacity: 1;
+}
+
+/* ---------- Text column ---------- */
+.bag-dialog__body {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: var(--space-sm);
+  min-height: 0;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  overflow-y: auto; /* long care notes scroll here; the photo never moves */
+}
+
+.bag-dialog__type {
+  padding: 0.15rem 0.7rem;
+  border-radius: var(--radius-pill);
+  background: var(--pink);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.bag-dialog__title {
+  font-size: clamp(2.25rem, 3.5vw, 3rem);
+}
+
+.bag-dialog__desc {
+  font-weight: 300;
+}
+
+.bag-dialog__note {
+  font-size: var(--fs-small);
+  color: var(--ink-soft);
+}
+
+.bag-dialog__care-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: var(--space-xs);
+  padding: 0.55em 1.3em;
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  font-size: var(--fs-small);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color var(--dur) var(--ease);
+}
+
+.bag-dialog__care-btn::after {
+  content: "+";
+  font-size: 1.1em;
+  line-height: 1;
+}
+
+.bag-dialog__care-btn[aria-expanded="true"] {
+  background: var(--pink);
+  border-color: var(--pink);
+}
+
+.bag-dialog__care-btn[aria-expanded="true"]::after {
+  content: "\2212";
+}
+
+.bag-dialog__care-btn:hover {
+  background: var(--white);
+}
+
+.bag-dialog__care-btn[aria-expanded="true"]:hover {
+  background: var(--pink-deep);
+}
+
+.bag-dialog__care {
+  width: 100%;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-card);
+  background: var(--white);
+}
+
+.bag-dialog__care h3 {
+  margin: 0 0 0.5rem;
+  font-size: var(--fs-small);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.bag-dialog__care ul {
+  display: grid;
+  gap: 0.4rem;
+  padding-left: 1.1rem;
+  list-style: disc;
+  font-size: 0.875rem;
+  font-weight: 300;
+  line-height: 1.55;
+}
+
+.bag-dialog__care li::marker {
+  color: var(--pink-deep);
+}
+
+.bag-dialog__close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--pink);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color var(--dur) var(--ease);
+}
+
+.bag-dialog__close:hover {
+  background: var(--pink-deep);
+}
+
+@keyframes dialog-in {
+  from { opacity: 0; transform: translateY(12px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ---------- Phones and narrow screens ----------
+   Full-screen window: the photo fills the screen width (never taller than the
+   screen), and the text sits underneath. */
+@media (max-width: 720px) {
+  .bag-dialog {
+    --edge: 0px;
+    width: 100vw;
+    max-width: 100vw;
+    height: 100svh;
+    border-radius: 0;
+    overflow-y: auto;
+  }
+
+  .bag-dialog[open] {
+    grid-template-columns: 1fr;
+    align-content: start;
+  }
+
+  .bag-dialog__media {
+    --photo-h: min(calc((100vw - 2 * var(--pad)) / var(--ratio, 0.5625)), calc(100svh - 2 * var(--pad)));
+  }
+
+  .gallery,
+  .bag-dialog__picture img {
+    width: 100%;
+    max-width: none;
+  }
+
+  .bag-dialog__picture img {
+    height: auto;
+    max-height: calc(100svh - 2 * var(--pad));
+  }
+
+  .bag-dialog__body {
+    align-content: start;
+    overflow: visible;
+    padding-top: var(--space-md);
+  }
+
+  .gallery__nav {
+    width: 2.4rem;
+    height: 2.4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bag-dialog[open] {
+    animation: none;
+  }
+}

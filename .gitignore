@@ -1,0 +1,19 @@
+# Original full-size photos stay on this computer only (the site uses img/).
+# Back them up separately. `npm run images` needs them to regenerate img/.
+aniana/
+
+# Dependencies (only needed for `npm run images`)
+node_modules/
+
+# Build output of the deploy workflow
+_site/
+
+# Downloaded font package (the font itself lives in fonts/)
+OnlineWebFonts_COM_*/
+
+# Local editor / Claude settings
+.claude/
+
+# OS clutter
+Thumbs.db
+.DS_Store

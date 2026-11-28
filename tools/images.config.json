@@ -1,0 +1,210 @@
+{
+  "sourceDir": "aniana",
+  "outputDir": "img",
+  "presets": {
+    "hero": [
+      640,
+      1024,
+      1600,
+      2200
+    ],
+    "wide": [
+      640,
+      1024,
+      1600,
+      2000
+    ],
+    "card": [
+      400,
+      800,
+      1200
+    ],
+    "logo": [
+      96,
+      192
+    ],
+    "cutout": [
+      300,
+      600
+    ],
+    "portrait": [
+      400,
+      800,
+      1086
+    ],
+    "gallery": [
+      600,
+      1200
+    ],
+    "phone": [
+      450,
+      900
+    ]
+  },
+  "images": [
+    {
+      "src": "website/hero-pink-leather-street.jpg",
+      "name": "hero-wide",
+      "preset": "hero",
+      "upscaleTo": 2200,
+      "quality": {
+        "avif": 64,
+        "webp": 85,
+        "jpeg": 86
+      }
+    },
+    {
+      "src": "leather/babypinkleather/this.jpg",
+      "name": "hero-tall",
+      "preset": "card",
+      "quality": {
+        "avif": 62,
+        "webp": 84,
+        "jpeg": 85
+      }
+    },
+    {
+      "src": "crochet/burgundycrochet/OneOfOneImage.jpeg",
+      "name": "why-burgundy-crochet",
+      "preset": "wide"
+    },
+    {
+      "src": "crochet/brown/this.jpeg",
+      "name": "brown-crochet",
+      "preset": "card"
+    },
+    {
+      "src": "crochet/fialova/this.jpeg",
+      "name": "purple-crochet",
+      "preset": "card"
+    },
+    {
+      "src": "crochet/zelena/this.jpeg",
+      "name": "green-crochet",
+      "preset": "card"
+    },
+    {
+      "src": "crochet/burgundycrochet/image00001.jpeg",
+      "name": "explore-crochet",
+      "preset": "card"
+    },
+    {
+      "src": "leather/navyblueleather/this.jpg",
+      "name": "explore-leather",
+      "preset": "card"
+    },
+    {
+      "src": "logosetc/niana-highlight-na-removebg-preview.png",
+      "name": "logo-na",
+      "preset": "logo",
+      "trim": true
+    },
+    {
+      "src": "crochet/burgundycrochet/this.jpeg",
+      "name": "shop-burgundy-crochet",
+      "preset": "card"
+    },
+    {
+      "src": "crochet/babypinkcrochet/this.jpg",
+      "name": "shop-baby-pink-crochet",
+      "preset": "card"
+    },
+    {
+      "src": "crochet/pinegreencrochet/this.jpg",
+      "name": "shop-pine-green-crochet",
+      "preset": "card"
+    },
+    {
+      "src": "leather/babypinkleather/this.jpg",
+      "name": "shop-baby-pink-leather",
+      "preset": "card"
+    },
+    {
+      "src": "crochet/cubacustomcrochet/image00010.jpeg",
+      "name": "shop-cuba-custom-crochet",
+      "preset": "card"
+    },
+    {
+      "src": "crochet/redcrochet/this.jpeg",
+      "name": "shop-wine-red-crochet",
+      "preset": "card"
+    },
+    {
+      "src": "crochet/triangle/this.jpg",
+      "name": "shop-triangle-black-crochet",
+      "preset": "card"
+    },
+    {
+      "src": "crochet/fluffybluecrochet/thiss.jpeg",
+      "name": "shop-fluffy-blue-crochet",
+      "preset": "card"
+    },
+    {
+      "src": "crochet/whitecrochet/this.jpeg",
+      "name": "shop-white-crochet",
+      "preset": "card"
+    },
+    {
+      "src": "crochet/matchagreencrochet/this.jpeg",
+      "name": "shop-matcha-green-crochet",
+      "preset": "card"
+    },
+    {
+      "src": "crochet/darkbluecrochet/this.jpeg",
+      "name": "shop-dark-blue-crochet",
+      "preset": "card"
+    },
+    {
+      "src": "logosetc/ChatGPT_Image_Sep_16__2026__11_49_34_AM-removebg-preview.png",
+      "name": "about-cutout-black-triangle",
+      "preset": "cutout",
+      "trim": true
+    },
+    {
+      "src": "logosetc/ChatGPT_Image_Sep_16__2026__11_49_48_AM-removebg-preview.png",
+      "name": "about-cutout-pink-leather",
+      "preset": "cutout",
+      "trim": true
+    },
+    {
+      "src": "logosetc/ChatGPT_Image_Sep_16__2026__11_49_28_AM-removebg-preview.png",
+      "name": "about-cutout-pink-crochet",
+      "preset": "cutout",
+      "trim": true
+    },
+    {
+      "src": "logosetc/ChatGPT Image Sep 17, 2026, 05_52_54 PM.png",
+      "name": "about-nina",
+      "preset": "portrait",
+      "trim": true
+    },
+    {
+      "src": "logosetc/3d6a9bfe6515a0ca19b8a096a29032fe-removebg-preview.png",
+      "name": "about-reviews-phone",
+      "preset": "phone",
+      "trim": true,
+      "upscaleTo": 900
+    }
+  ],
+  "galleryExclude": [
+    "Header.jpg",
+    "OneOfOneImage.jpeg"
+  ],
+  "galleries": {
+    "burgundy-crochet": "crochet/burgundycrochet",
+    "baby-pink-crochet": "crochet/babypinkcrochet",
+    "navy-blue-leather": "leather/navyblueleather",
+    "pine-green-crochet": "crochet/pinegreencrochet",
+    "baby-pink-leather": "leather/babypinkleather",
+    "cuba-custom-crochet": "crochet/cubacustomcrochet",
+    "wine-red-crochet": "crochet/redcrochet",
+    "triangle-black-crochet": "crochet/triangle",
+    "fluffy-blue-crochet": "crochet/fluffybluecrochet",
+    "white-crochet": "crochet/whitecrochet",
+    "matcha-green-crochet": "crochet/matchagreencrochet",
+    "dark-blue-crochet": "crochet/darkbluecrochet",
+    "brown-crochet": "crochet/brown",
+    "purple-crochet": "crochet/fialova",
+    "green-crochet": "crochet/zelena"
+  }
+}

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="js/lang.js"></script>
+  <title>Imprint — NIANA</title>
+  <meta name="description" content="Who runs the NIANA website, and how to reach us.">
+  <meta name="theme-color" content="#ffbecc">
+  <link rel="icon" type="image/png" href="img/logo-na-96.png">
+
+  <link rel="preload" href="fonts/soli-px-bold.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/legal.css">
+  <script src="js/i18n-sk.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/nav.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-header" data-header>
+    <nav class="nav container" aria-label="Main">
+      <a class="nav__logo" href="index.html" aria-label="NIANA, home">
+        <picture>
+          <source type="image/avif" srcset="img/logo-na-96.avif 96w, img/logo-na-188.avif 188w" sizes="80px">
+          <source type="image/webp" srcset="img/logo-na-96.webp 96w, img/logo-na-188.webp 188w" sizes="80px">
+          <img src="img/logo-na-188.png" srcset="img/logo-na-96.png 96w, img/logo-na-188.png 188w" sizes="80px"
+               width="188" height="110" alt="">
+        </picture>
+      </a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <div class="nav__menu" id="nav-menu" data-nav-menu>
+        <ul class="nav__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <p class="nav__lang" aria-label="Language">
+          <span aria-current="true">EN</span><span aria-hidden="true">/</span><span>SK</span>
+        </p>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="legal">
+    <article class="legal__inner container" aria-labelledby="imprint-title">
+      <header class="legal__header">
+        <p class="legal__eyebrow">Imprint</p>
+        <h1 id="imprint-title">Imprint</h1>
+        <p class="legal__updated">Last updated: <time datetime="2026-11-27">27 November 2026</time></p>
+      </header>
+
+      <section aria-labelledby="i-who">
+        <h2 id="i-who">Who runs this website</h2>
+        <!-- TODO before going live: fill in the full legal name and postal address. -->
+        <dl class="legal__list">
+          <dt>Name</dt>
+          <dd>Nina [surname], trading as NIANA (handmade bags)</dd>
+          <dt>Address</dt>
+          <dd>[Street and number], [postcode] [city], [country]</dd>
+          <dt>Email</dt>
+          <dd>ninahaj.work [at] gmail.com</dd>
+          <dt>Instagram</dt>
+          <dd><a href="https://www.instagram.com/" rel="noopener" target="_blank">NIANA on Instagram</a></dd>
+        </dl>
+        <!-- If NIANA is registered as a business, add the registration number and VAT number here. -->
+      </section>
+
+      <section aria-labelledby="i-content">
+        <h2 id="i-content">Responsible for the content</h2>
+        <p>Nina, at the address above.</p>
+      </section>
+
+      <section aria-labelledby="i-credits">
+        <h2 id="i-credits">Credits</h2>
+        <ul>
+          <li>Bags, photos and texts: &copy; 2026 NIANA. Please don't reuse them without asking first.</li>
+          <li>Headings use the font Soli Px. Fonts made from <a href="http://www.onlinewebfonts.com" rel="noopener" target="_blank">Web Fonts</a> is licensed by CC BY 4.0.</li>
+          <li>Body text uses the font Poppins, licensed under the SIL Open Font License.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="i-links">
+        <h2 id="i-links">Links to other websites</h2>
+        <p>
+          This site links to a few other websites, such as Instagram. We have no control over their
+          content and aren't responsible for it. If we find out that a linked page breaks the law,
+          we'll remove the link.
+        </p>
+      </section>
+
+      <p class="legal__more">
+        How we handle personal data is explained in the <a href="privacy.html">privacy policy</a>.
+      </p>
+    </article>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer__top container">
+      <div class="footer__brand">
+        <p class="footer__title">Handmade bags</p>
+        <p class="footer__tagline">Made by hand, piece by piece.</p>
+      </div>
+      <nav class="footer__cols" aria-label="Footer">
+        <div>
+          <h3 class="footer__heading">Shop</h3>
+          <ul>
+            <li><a href="shop.html#crochet">Crochet</a></li>
+            <li><a href="shop.html#leather">Leather</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Studio</h3>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Care</h3>
+          <p>Care notes live on every page</p>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer__bottom container">
+      <div>
+        <p class="footer__copy">N I A N A &copy; 2026</p>
+        <p class="footer__credit">Fonts made from <a href="http://www.onlinewebfonts.com" rel="noopener" target="_blank">Web Fonts</a> is licensed by CC BY 4.0</p>
+      </div>
+      <ul class="footer__legal">
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="imprint.html" aria-current="page">Imprint</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="cookies.html">Cookies</a></li>
+        <li><a href="https://www.instagram.com/" rel="noopener" target="_blank">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
