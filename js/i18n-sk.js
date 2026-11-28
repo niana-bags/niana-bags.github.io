@@ -42,6 +42,7 @@ window.NIANA_I18N_SK = Object.freeze({
     '15 bags': '15 tašiek',
     'see details': 'zobraziť detail',
     'new': 'nové',
+    'Sold out': 'Vypredané',
     'more coming soon...': 'čoskoro pribudnú ďalšie...',
     'Close': 'Zavrieť',
     'One of one: made once, by hand, and never repeated.': 'Unikát: vyrobená ručne a len raz. Druhá taká už nebude.',

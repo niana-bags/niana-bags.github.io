@@ -9,7 +9,7 @@
   const dict = dicts[lang] || null;
   const root = document.documentElement;
 
-  const TEXT_SEL = 'p, li, dt, dd, label, button, blockquote, a, span.pill, span.visually-hidden, span.bag-card__tag, span.shop-card__new';
+  const TEXT_SEL = 'p, li, dt, dd, label, button, blockquote, a, span.pill, span.visually-hidden, span.bag-card__tag, span.shop-card__new, span.bag-card__sold';
   const KEEP_ENGLISH = 'h1, h2, h3, h4, .nav, [class*="eyebrow"], .footer__heading, .footer__title, .footer__credit, .bag-card__name, [data-dialog-title], [data-dialog-type], script, style';
   const ATTRS = ['alt', 'aria-label', 'placeholder'];
 
