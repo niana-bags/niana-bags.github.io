@@ -131,7 +131,7 @@
   grid-column: 1;
   grid-row: 2;
   align-self: end;
-  width: min(100%, 36rem);
+  width: min(100%, 24rem);
 }
 
 .reviews__phone img {
@@ -256,7 +256,7 @@
   .reviews__phone {
     grid-row: 3;
     justify-self: center;
-    width: min(100%, 24rem);
+    width: min(100%, 16rem);
     margin-top: var(--space-lg);
   }
 }

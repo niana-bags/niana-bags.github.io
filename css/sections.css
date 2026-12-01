@@ -297,9 +297,9 @@
   }
 }
 
-.arrivals__grid li:nth-child(1) { --focus-y: 55%; }
-.arrivals__grid li:nth-child(2) { --focus-y: 52%; }
-.arrivals__grid li:nth-child(3) { --focus-y: 45%; }
+.arrivals__grid li:nth-child(1) { --focus-y: 35%; }
+.arrivals__grid li:nth-child(2) { --focus-y: 78%; }
+.arrivals__grid li:nth-child(3) { --focus-y: 62%; }
 
 .bag-card__name {
   padding-left: 0.4rem;

@@ -52,11 +52,11 @@ window.NIANA_I18N_SK = Object.freeze({
 
     // ---------- About ----------
     "Buying a Niana bag is closer to buying someone's time than buying a product. Nina sits down with cotton yarn and crochets each bag by hand, no two quite identical, since hands aren't machines and that's the whole point. The yarn is picked for how it holds up over years, not how it looks on day one. <em>Nothing gets restocked, because that would mean making the same thing twice.</em>":
-      'Keď si kupuješ tašku Niana, nekupuješ si len výrobok, ale hlavne niečí čas. Nina si sadne s bavlnkou a každú tašku uháčkuje ručne. Žiadne dve nie sú úplne rovnaké, lebo ruky nie sú stroje, a presne o to ide. Bavlnku vyberá tak, aby vydržala roky, nie len aby pekne vyzerala prvý deň. <em>Nič sa nedorába, lebo to by znamenalo urobiť tú istú vec dvakrát.</em>',
+      'Značka Niana je založená na slow fashion a poctivej ručnej práci. Každú tašku tvoríme kúsok po kúsku, s bavlnkou a poriadnou dávkou trpezlivosti. Vyberáme len kvalitné materiály a priadzu, ktorá vydrží roky, nie len kým prejde trend. <em>Žiadna fabrika, žiadna hromadná výroba. Každý kúsok si nesie svoj vlastný charakter, lebo za ním stojí človek, nie stroj.</em>',
     "I'm Nina, and I'm the one actually making these bags, every single one, by hand. No factory, no team, no outsourcing, just me, a hook, and cotton yarn I pick out myself. I work on them between Slovakia and Belgium, usually one bag at a time, taking as long as it takes rather than rushing to hit some number.":
-      'Som Nina a všetky tieto tašky robím ja, každú jednu ručne. Žiadna fabrika, žiadny tím, nič nedávam robiť inde. Len ja, háčik a bavlnka, ktorú si sama vyberám. Tvorím medzi Slovenskom a Belgickom, väčšinou na jednej taške naraz, a robím na nej tak dlho, ako treba. Nikam sa nenáhlim kvôli nejakým číslam.',
+      'Ahoj! Moje meno je Nina a som tvorkyňa týchto kabeliek, od návrhu až po finálny produkt. Len ja, háčik a priadza, ktorú vyberám podľa kvality, nie podľa toho, čo je práve najlacnejšie.',
     "I started doing this because I liked making things with my hands, not because I set out to run a brand, and that's still basically what this is, just with a name on it now.":
-      'Začala som s tým preto, že ma baví tvoriť vlastnými rukami, nie preto, že by som chcela mať značku. A vlastne je to tak doteraz, len to už má meno.',
+      'Vždy som mala rada všetky aktivity spojené s kreativitou, od maľovania a kreslenia až po háčkovanie a dizajn, presne z tejto lásky vznikla Niana.',
     'say hi': 'napíš mi',
     "I'm so in love!": 'Som úplne zamilovaná!',
     'Wow, so beautiful': 'Wow, je nádherná',
@@ -66,7 +66,7 @@ window.NIANA_I18N_SK = Object.freeze({
 
     // ---------- Contact ----------
     "Got a question, want something custom made, or just want to say hi? Reach out, I read everything myself and I'll get back to you personally, usually within a day or two. <span class=\"contact-email\" data-email-user=\"ninahaj.work\" data-email-domain=\"gmail.com\" hidden=\"\"> You can also email me directly at <a data-email-link=\"\" href=\"#\"></a>. </span>":
-      'Máš otázku, chceš niečo na mieru alebo len pozdraviť? Napíš mi. Všetky správy čítam sama a odpíšem ti osobne, väčšinou do dňa či dvoch. <span class="contact-email" data-email-user="ninahaj.work" data-email-domain="gmail.com" hidden=""> Môžeš mi napísať aj priamo na <a data-email-link="" href="#"></a>. </span>',
+      'Máš otázku, chceš niečo na mieru alebo len pozdraviť? Napíš mi. Každú správu si čítam a odpíšem ti do dňa či dvoch. <span class="contact-email" data-email-user="ninahaj.work" data-email-domain="gmail.com" hidden=""> Vyplň formulár nižšie, alebo mi napíš rovno na <a data-email-link="" href="#"></a>. </span>',
     "Niana bags aren't sold directly through this website right now, so if you want to get your hands on one, message me here or on Instagram and I'll help you sort it out from there.":
       'Tašky Niana sa zatiaľ cez web priamo nepredávajú. Ak ťa nejaká zaujala, napíš mi sem alebo na Instagram a dohodneme sa.',
     'Asking about: <strong data-bag-name=""></strong>': 'Pýtaš sa na: <strong data-bag-name=""></strong>',
